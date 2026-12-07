@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nora Silvia Vieytes Cichero</title>
+<meta name="description" content="Nora Silvia Vieytes Cichero, applied researcher in educational data science and AI for multilingual learners. Inventor of the Longitudinal Growth Stagnation Framework (LGSF), patent pending.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e8eeef);--soft:light-dark(#4d555c,#a9b6b9);--rule:light-dark(#d9dde0,#26363a);--teal:light-dark(#0b5d63,#5fc4c9);--tint:light-dark(#eef5f5,#12232a);--line:light-dark(#b9c2c7,#3b5157)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;letter-spacing:-.02em;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(26px,3vw,34px);margin-bottom:18px}
+h3{font-size:20px;margin-bottom:6px}
+p{margin:0 0 14px;max-width:68ch}
+a{color:var(--teal);text-underline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
+.band+.band{border-top:1px solid var(--rule)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);padding:12px max(5vw,16px)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px}
+nav b{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;font-size:18px;margin-right:auto}
+nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:8px 0}
+nav a:hover,nav a:focus-visible{color:var(--teal);text-decoration:underline}
+@media(max-width:600px){nav b{width:100%}nav a{font-size:14px}}
+</style>
+<nav aria-label="Sections"><div class="wrap"><b>Nora Silvia Vieytes Cichero</b><a href="#lgsf">LGSF</a><a href="#work">Work</a><a href="#tools">Tools</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav>
+
+<style>
+.hero{padding-bottom:0}
+.lead{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px 48px;align-items:end}
+.hero h1{font-size:clamp(34px,4.6vw,52px)}
+.claim{font-size:18px;color:var(--soft);margin:0}
+.fig{position:relative;height:clamp(300px,38vw,420px);margin-top:28px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.fig svg text{font:13px Inter,sans-serif;fill:var(--soft);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.fig .lab{fill:var(--teal);font-weight:600}
+.caption{font-size:13px;color:var(--soft);padding:10px 0 28px;border-bottom:1px solid var(--rule)}
+@media(max-width:760px){.lead{grid-template-columns:1fr}}
+</style>
+<header class="band hero"><div class="wrap">
+  <div class="lead">
+    <h1>Finding the multilingual learners whose English growth has stalled</h1>
+    <p class="claim">Applied researcher in educational data science and AI. Inventor of the Longitudinal Growth Stagnation Framework (LGSF), patent pending.</p>
+  </div>
+  <div class="fig" id="fig" role="img" aria-label="Line chart of English proficiency for several students across eight school years. Most lines rise; one highlighted line stays flat for several years, the pattern LGSF identifies."><svg id="chart"></svg></div>
+  <p class="caption">Illustrative trajectories (synthetic data). Most students rise across eight school years; the highlighted student stays flat, the pattern LGSF flags for attention.</p>
+</div></header>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 56px}
+.figs{border-top:2px solid var(--ink);margin:0;padding:0;list-style:none}
+.figs li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--rule)}
+.figs b{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;font-size:30px;color:var(--teal);white-space:nowrap;min-width:3.2em}
+.figs span{color:var(--soft);font-size:15px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+</style>
+<section class="band" id="lgsf"><div class="wrap two">
+  <div>
+    <h2>LGSF classifies students by their language acquisition trajectory</h2>
+    <p>Annual English proficiency scores show where a student stands in one year. They do not show who has stopped moving across several years. The Longitudinal Growth Stagnation Framework (LGSF) reads several years of WIDA ACCESS results at once and combines a per-student stagnation indicator, trajectory profiles and risk tiers into student and cohort reports for teachers and school leaders.</p>
+    <p>It works with data schools already collect, so it adds no new testing. It is pre-registered on OSF and documented in a replication protocol with a model data-use agreement, so other districts can apply it to their own data.</p>
+    <p>WIDA ACCESS is used by 42 WIDA members to assess about 2 million students a year.</p>
+  </div>
+  <ul class="figs" aria-label="LGSF validation in figures">
+    <li><b>8</b><span>school years of district data, 2017–18 to 2024–25</span></li>
+    <li><b>238</b><span>multilingual learners in the validation study</span></li>
+    <li><b>858</b><span>longitudinal observations</span></li>
+    <li><b>19/762,965</b><span>U.S. patent application, filed August 3, 2026</span></li>
+  </ul>
+</div></section>
+
+<style>
+.list{margin:0;padding:0;list-style:none;border-top:2px solid var(--ink)}
+.list li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 24px;padding:16px 0;border-bottom:1px solid var(--rule)}
+.list .yr{color:var(--soft);font-size:15px;white-space:nowrap}
+.list p{margin:4px 0 0;color:var(--soft);font-size:15px}
+.kind{font-size:13px;color:var(--teal);font-weight:600}
+@media(max-width:600px){.list li{grid-template-columns:1fr}}
+</style>
+<section class="band" id="work"><div class="wrap">
+  <h2>Selected work</h2>
+  <ul class="list">
+    <li><span class="yr">2027</span><div><span class="kind">Conference presentation</span><h3>Beyond the Score: Detecting Language Stagnation Before It's Too Late</h3><p>TESOL 2027 International Convention &amp; Expo, Houston, Texas. Accepted as a 45-minute presentation.</p></div></li>
+    <li><span class="yr">2026</span><div><span class="kind">Patent application</span><h3>System and Method for Classifying Multilingual Learner Students by English Language Acquisition Trajectory Using Longitudinal Proficiency Assessment Data</h3><p>U.S. Patent Application No. 19/762,965, filed August 3, 2026; claims priority to U.S. Provisional Application No. 63/960,182, filed January 14, 2026. Patent pending.</p></div></li>
+    <li><span class="yr">2026</span><div><span class="kind">Preprint and pre-registration</span><h3>Longitudinal Growth Stagnation Framework</h3><p><a href="https://doi.org/10.35542/osf.io/2c54n_v1">Preprint, doi.org/10.35542/osf.io/2c54n_v1</a> · <a href="https://osf.io/ry9u5">Pre-registration, osf.io/ry9u5</a></p></div></li>
+    <li><span class="yr">2012</span><div><span class="kind">Book</span><h3>Efectos de la estructura organizacional escolar en el trabajo docente</h3><p>Editorial Académica Española. ISBN 978-3659010569. Core text of a master's program in educational institutions for ten cohorts.</p></div></li>
+  </ul>
+</div></section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.card{background:var(--tint);padding:22px;border:1px solid var(--rule)}
+.card p{color:var(--soft);font-size:15px}
+</style>
+<section class="band" id="tools"><div class="wrap">
+  <h2>Open tools for multilingual learners</h2>
+  <div class="cards">
+    <div class="card"><h3>Writing Feedback Assistant</h3><p>An AI-supported tool that gives multilingual learners feedback on their writing, built for classroom use.</p><a href="https://github.com/noravieytes/writing-feedback-assistant">View on GitHub</a></div>
+    <div class="card"><h3>All code and tools</h3><p>Public repositories for LGSF-related tools and classroom AI resources.</p><a href="https://github.com/noravieytes">github.com/noravieytes</a></div>
+  </div>
+</div></section>
+
+<style>
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 56px}
+@media(max-width:760px){.cols{grid-template-columns:1fr}}
+</style>
+<section class="band" id="experience"><div class="wrap">
+  <h2>Twenty years in education and research in Mexico and the United States</h2>
+  <div class="cols">
+    <div>
+      <ul class="list">
+        <li><span class="yr">2025–</span><div><h3>Winchester Public Schools, Virginia</h3><p>Department of Multilingual Programs. Member of the district AI Task Force. Pilot and validation site for LGSF.</p></div></li>
+        <li><span class="yr">Earlier</span><div><h3>Universidad Justo Sierra, Acapulco</h3><p>Director of a master's program; supervised about 120 theses across seven cohorts.</p></div></li>
+        <li><span class="yr">Earlier</span><div><h3>Tecnológico de Monterrey</h3><p>Thesis advisor.</p></div></li>
+      </ul>
+    </div>
+    <div>
+      <ul class="list">
+        <li><span class="yr">2026–</span><div><h3>Doctorate in Artificial Intelligence</h3><p>Universidad Americana de Europa (UNADE). Doctoral student.</p></div></li>
+        <li><span class="yr">2026–29</span><div><h3>State Registry of Teacher Researchers</h3><p>Secretaría de Educación Guerrero, Mexico (also 2020–2023).</p></div></li>
+        <li><span class="yr">2010</span><div><h3>Master's in Educational Institutions Administration</h3><p>Tecnológico de Monterrey.</p></div></li>
+        <li><span class="yr">2005</span><div><h3>B.A. in English Language Teaching</h3><p>Universidad Autónoma de Guerrero.</p></div></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--teal);color:#fff}
+.contact h2{color:#fff}
+.contact a{color:#fff}
+.links{display:flex;flex-wrap:wrap;gap:10px 28px;margin:0;padding:0;list-style:none;font-size:17px}
+.links li{padding:6px 0}
+.contact small{display:block;margin-top:28px;font-size:13px;opacity:.85}
+</style>
+<footer class="band contact" id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p>Collaboration on multilingual learner data, district pilots of LGSF and AI in K-12 education.</p>
+  <ul class="links">
+    <li>Email: <a href="mailto:nora.vieytes@gmail.com">nora.vieytes@gmail.com</a></li>
+    <li><a href="https://orcid.org/0009-0005-8499-1781">ORCID 0009-0005-8499-1781</a></li>
+    <li><a href="https://www.linkedin.com/in/noravieytes">LinkedIn</a></li>
+    <li><a href="https://github.com/noravieytes">GitHub</a></li>
+  </ul>
+  <small>© 2026 Nora Silvia Vieytes Cichero. LGSF is the subject of a pending U.S. patent application.</small>
+</div></footer>
+
+<script>
+{
+const s=document.getElementById('chart');
+let seed=7;const r=()=>(seed=seed*16807%2147483647)/2147483647;
+const yrs=['17–18','18–19','19–20','20–21','21–22','22–23','23–24','24–25'];
+const lines=[];
+for(let i=0;i<9;i++){let v=1.4+r()*1.2;const p=[];for(let t=0;t<8;t++){p.push(v);v+=0.25+r()*0.45;}lines.push(p);}
+const flat=[2.1,2.6,2.95,3.0,3.02,3.05,3.04,3.08];
+const draw=()=>{
+  const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+  const m={l:W<520?34:44,r:W<520?16:150,t:16,b:34};
+  const x=t=>m.l+t*(W-m.l-m.r)/7,y=v=>H-m.b-(v-1)/(6-1)*(H-m.t-m.b);
+  const path=p=>p.map((v,t)=>(t?'L':'M')+x(t).toFixed(1)+' '+y(Math.min(v,6)).toFixed(1)).join(' ');
+  const E=(tag,a,txt)=>'<'+tag+Object.keys(a).map(k=>' '+k+'="'+a[k]+'"').join('')+(txt===undefined?'/>':'>'+txt+'</'+tag+'>');
+  let g='';
+  for(let v=1;v<=6;v++){g+=E('line',{x1:m.l,x2:W-m.r,y1:y(v),y2:y(v),stroke:'var(--rule)'})+E('text',{x:m.l-10,y:y(v)+4,'text-anchor':'end'},v);}
+  yrs.forEach((t,i)=>{if(W<520&&i%2)return;g+=E('text',{x:x(i),y:H-10,'text-anchor':'middle'},t);});
+  lines.forEach(p=>{g+=E('path',{d:path(p),fill:'none',stroke:'var(--line)','stroke-width':2});});
+  g+=E('rect',{x:x(3),y:m.t,width:x(7)-x(3),height:H-m.t-m.b,fill:'var(--teal)',opacity:'.07'});
+  g+=E('path',{d:path(flat),fill:'none',stroke:'var(--teal)','stroke-width':4,'stroke-linecap':'round'});
+  g+=E('circle',{cx:x(7),cy:y(flat[7]),r:5,fill:'var(--teal)'});
+  if(W>=520){g+=E('text',{class:'lab',x:x(7)+12,y:y(flat[7])+4},'Flat for 4 years')+E('text',{x:x(7)+12,y:y(flat[7])+22},'flagged by LGSF');}
+  else{g+=E('text',{class:'lab',x:x(3)+6,y:y(flat[3])+24},'Flat for 4 years');}
+  s.innerHTML=g;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);draw();
+}
+</script>
+</body>
+</html>
